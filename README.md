@@ -1,6 +1,5 @@
-# Production AI Platform
+# Nexus AI
 
-A production-grade AI platform demonstrating the full LLM engineering stack — RAG pipelines, multi-agent orchestration, evaluation frameworks, guardrails, and CI/CD deployment.
 
 **Live Demo:** https://ai-platform-frontend-vtvta23tia-uc.a.run.app
 **GitHub:** https://github.com/SharveshSelva/llm-builder-platform
